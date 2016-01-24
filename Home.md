@@ -7,10 +7,9 @@ Right now (January 2016), it is pretty modest:
 
 **Basic execution**<p\>
 This outputs 2 octaves from C3 (about 131 Hz) to B4 inclusive, with each note using a simple tone, lasting for 1 second.
-How to execute:
-cd (checkout folder)
-dnx -p .\Model\project.json run
-
+How to execute:<p\>
+    <code>cd (checkout folder)<p\>
+   dnx -p .\Model\project.json run</code><p/>
 ![](https://dennisaa.files.wordpress.com/2016/01/tones03.jpg)
 
 **Tests**<p\>
