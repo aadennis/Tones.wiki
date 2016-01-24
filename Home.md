@@ -18,3 +18,9 @@ The test framework is XUnit, as this works in DNX off the bat, and MSUnit does n
 By default, on success, XUnit from the command line is pretty quiet about what was included, so I have made use of the 4.5 capability in CallerMemberName to expose the name of the caller:
 
 ![](https://dennisaa.files.wordpress.com/2016/01/tones04.jpg)
+
+**Running the tests**<p/>
+<code>cd (checkout folder)<p\>
+dnx -p .\Model.Tests\project.json test</code><p/>
+
+![](https://dennisaa.files.wordpress.com/2016/01/tones05.jpg)
