@@ -20,7 +20,7 @@ By default, on success, XUnit from the command line is pretty quiet about what w
 
 ![](https://dennisaa.files.wordpress.com/2016/01/tones04.jpg)
 
-<h2 id="tests>**Running the tests**</h2><p/>
+<h2 id="RunningTests">Running the tests</h2><p/>
 <code>cd (checkout folder)<p\>
 dnx -p .\Model.Tests\project.json test</code><p/>
 
